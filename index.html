@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Vuelos</title>
+    <link rel="stylesheet" href="Dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0/dist/chartjs-plugin-datalabels.min.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="profile-card">
+                    <img src="https://via.placeholder.com/80/D4A846/FFFFFF?text=AJ" alt="Alex Johnson" class="profile-pic">
+                    <div class="profile-info">
+                        <h3>ALEX JOHNSON</h3>
+                        <span>alex.johnson@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+            <nav class="main-menu">
+                <ul>
+                    <li class="active"><a href="#"><i class="fas fa-th-large"></i> DASHBOARD</a></li>
+                    <li><a href="#"><i class="fas fa-plane"></i> FLIGHTS</a></li>
+                    <li><a href="#"><i class="fas fa-wallet"></i> WALLET</a></li>
+                    <li><a href="#"><i class="fas fa-file-alt"></i> REPORTS</a></li>
+                    <li><a href="#"><i class="fas fa-chart-line"></i> STATISTICS</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> SETTINGS</a></li>
+                </ul>
+            </nav>
+            <div class="active-users-card">
+                <h4>ACTIVE USERS</h4>
+                <div class="user-avatars">
+                    <img src="https://via.placeholder.com/40/FFFFFF/4A5F57?text=U1" alt="User 1">
+                    <img src="https://via.placeholder.com/40/FFFFFF/4A5F57?text=U2" alt="User 2">
+                    <img src="https://via.placeholder.com/40/FFFFFF/4A5F57?text=U3" alt="User 3">
+                    <span class="more-users">+70</span>
+                </div>
+                <div class="world-map">
+                    <img src="https://via.placeholder.com/200x100/4A5F57/D4A846?text=MAP" alt="World Map">
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="header-decor-top"></div> 
+
+            <div class="cards-grid">
+                <div class="card card-boeing">
+                    <div class="card-content">
+                        <h4>Boeing 767</h4>
+                        <span class="price">$548</span>
+                    </div>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Airplane_silhouette_side_view.png" alt="Boeing 767" class="card-plane">
+                    <div class="card-decor-line"></div>
+                </div>
+                <div class="card card-airbus">
+                    <div class="card-content">
+                        <h4>Airbus 811</h4>
+                        <span class="price">$620</span>
+                    </div>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Airplane_silhouette_side_view.png" alt="Airbus 811" class="card-plane">
+                    <div class="card-decor-line"></div>
+                </div>
+                <div class="card card-total-flights">
+                    <div class="card-content">
+                        <h4>Total Flights</h4>
+                        <span class="count">850</span>
+                    </div>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/World_network_map.svg/1024px-World_network_map.svg.png" alt="World Map" class="card-map">
+                </div>
+            </div>
+
+            <div class="main-sections-grid">
+                <div class="section last-trips">
+                    <h3>Last Trips</h3>
+                    <p>Overview of latest month</p>
+                    <div class="trips-table-header">
+                        <span>Members</span>
+                        <span>Flight</span>
+                        <span>Total Members</span>
+                        <span>Ticket Price</span>
+                    </div>
+                    <div class="trip-item">
+                        <div class="member-info">
+                            <img src="https://via.placeholder.com/40/D4A846/FFFFFF?text=JD" alt="John Doe" class="member-pic">
+                            <span>John Doe</span>
+                            <small>john@gmail.com</small>
+                        </div>
+                        <span>Qatar</span>
+                        <span class="badge">5</span>
+                        <span>$56k</span>
+                    </div>
+                    <div class="trip-item">
+                        <div class="member-info">
+                            <img src="https://via.placeholder.com/40/4A5F57/FFFFFF?text=ML" alt="Martin Loiness" class="member-pic">
+                            <span>Martin Loiness</span>
+                            <small>martin_loi@gmail.com</small>
+                        </div>
+                        <span>Emirates</span>
+                        <span class="badge">2</span>
+                        <span>$56k</span>
+                    </div>
+                </div>
+
+                <div class="section statistics-chart">
+                    <h3>Statistics</h3>
+                    <div class="chart-container">
+                        <canvas id="statisticsChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="section flights-share-chart">
+                    <h3>Flights Share</h3>
+                    <div class="chart-container">
+                        <canvas id="flightsShareChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="section flights-schedule-chart">
+                    <h3>Flights Schedule</h3>
+                    <div class="chart-container">
+                        <canvas id="flightsScheduleChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
